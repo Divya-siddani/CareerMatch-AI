@@ -1,0 +1,28 @@
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Personal documents
+*.pdf
+*.docx
+*.doc
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
