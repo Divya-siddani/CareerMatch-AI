@@ -43,19 +43,6 @@ The application uses Natural Language Processing (NLP) and Sentence Transformers
 6. Identify matched and missing skills.
 7. Generate recommendations and downloadable reports.
 
-## 📸 Application Screenshots
-
-### Dashboard
-![Dashboard](dashboard.png)
-
-### Resume Analysis
-![Resume Analysis](resume-analysis.png)
-
-### Skill Match Count
-![Skill Match Count](match-count.png)
-
-### Job Recommendations
-![Job Recommendations](job-recommendations.png)
 
 ## 🚀 Installation and Setup
 
@@ -117,10 +104,10 @@ SASTRA Deemed University
 ![dashboard](dashboard.png)
 
 ### skill analysis
-![skill analysis](skill analysis.png)
+![skill analysis](skillanalysis.png)
 
 ### Job Recommendations
-![job recommendations](job recommendations.png)
+![job recommendations](job-recommendations.png)
 
 ### Match count
-![match count](match count.png)
+![match count](matchcount.png)
